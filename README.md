@@ -1,0 +1,2 @@
+# OpenVINO_SR1033_guide_ko
+OpenVINO_SR1033_guide_ko
